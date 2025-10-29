@@ -1,0 +1,185 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vb;
+   background: url('img/second.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    text-decoration: none;
+}
+header{
+ position:fixed ;
+ top: 0%;
+ left: 0%;
+ width: 100%;
+ height: 8% ;
+ padding: 10px 10px;
+ display: flex;;
+justify-content: space-between;
+align-items: center;
+z-index: 99;
+}
+.logo{
+    font-size: 25px;
+    user-select: none;
+    margin-left: 30px;
+}
+.navigation a{
+    position: relative;
+    font-size: 1.1em;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 10px;
+}
+.navigation a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: rgb(255, 255, 255);
+    border-radius: 5px;
+    transform-origin: right;
+    transform: scaleX(0);
+    transition:transform .5s;
+}
+.navigation a:hover:after{
+    transform-origin:left;
+    transform: scaleX(1);
+}
+.navigation btnlogin-popup{
+    width: 130px;
+    height: 50px;
+    margin-left: 70px;
+}
+
+/* mine page*/
+.continer{
+    margin-right: 10%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 50px 0;
+    /*gap: 40px 50px; */
+    
+}
+
+.continer .drop{
+    position: relative;
+    width: 350px;
+    height: 350px;
+    background: #ffffff;
+    box-shadow: inset 20px 20px 20px rgba(255, 0, 149, 0.5),
+    25px 35px 20px rgba(255, 255,255, 0.2),
+    25px 30px 30px rgba(255,255,255, 0.2),
+    inset -20px -20px 20px rgba(66, 48, 226, 0.7) ; 
+    transition: 0.5s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.continer .drop:nth-child(1){
+    border-radius: 28% 72% 70% 30% / 22% 42% 58% 78% ;
+}
+
+.continer  .drop:hover{
+    border-radius: 50%;
+}
+
+/*.continer .drop::before{
+    content: '';
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    background: #cc0e0e;
+    border-radius: 50%;
+    top: 40px;
+    left: 75px;
+    opacity: 0.9;
+}
+
+/*.continer .drop::after{
+    content: '';
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #cc0e0e;
+    border-radius: 50%;
+    top: 80px;
+    left: 100px;
+    opacity: 0.9;
+}*/
+
+.continer .drop .contant{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 50px;
+}
+
+.continer .drop .contant h2{
+    position: relative;
+    height: 20%;
+    color: #ff0f5b;
+}
+
+.continer .drop .contant a{
+    text-decoration: none;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+/* form */
+.message{
+    padding: 30px;
+    background: transparent;
+    backdrop-filter: blur(5px);
+    width: 50%;
+    height: 70%;
+    margin-right: 60px;
+    display: flex;
+    transform: scale(0);
+    transition: transform .5s ease , height .2s ease;
+}
+/* js */
+.message.active-popup{
+    transform: scale(1);
+}
+
+.mess{
+    width: 100%;
+    padding: 10px;
+}
+input{
+    width: 30%;
+    height: 200%;
+     background: transparent; 
+     outline: none;
+    font-weight: 100;
+    margin-bottom: 10px;
+      
+}
+textarea{
+    background: transparent; 
+    outline: none;   
+    padding: 0 35px 0 5px;
+    width: 70%;
+    height: 200%;
+}
+.btn{
+    margin-top: 20px;
+    font-size: large;
+    cursor: pointer;
+    width: 50%;
+}
+

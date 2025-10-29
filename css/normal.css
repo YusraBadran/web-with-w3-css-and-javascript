@@ -1,0 +1,194 @@
+/*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}*/
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vb;
+   background: url('img/first.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+header{
+    padding: 10px 10px;
+    z-index: 99;
+    margin: 0px;
+}
+header{
+ position:fixed ;
+ top: 0%;
+ left: 0%;
+ width: 100%;
+ height: 8% ;
+ padding: 10px 10px;
+ display: flex;;
+justify-content: space-between;
+align-items: center;
+z-index: 99;
+}
+.logo{
+    font-size: 25px;
+    user-select: none;
+    margin-left: 30px;
+}
+.navigation a{
+    position: relative;
+    font-size: 1.1em;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 20px;
+    margin-right: 20px;
+
+    padding: 10px;
+}
+.navigation a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: rgb(255, 255, 255);
+    border-radius: 5px;
+    transform-origin: right;
+    transform: scaleX(0);
+    transition:transform .5s;
+}
+.navigation a:hover:after{
+    transform-origin:left;
+    transform: scaleX(1);
+}
+.navigation btnlogin-popup{
+    width: 130px;
+    height: 50px;
+    margin-left: 70px;
+}
+
+/* mine page*/
+.wrapper{
+    position: relative;
+    width: 400px;
+    height: 440px;
+    background: transparent;
+    border:none rgba(#a822bf,#A822BF,#A822BF,5);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform .5s ease , height .2s ease; /* for automatic dive wrapper (div)*/
+    transform: scale(0); /* for show or hide the wrapper (div)  boolean (0(hide) or 1(show))*/
+    overflow: hidden; /* to hidden any thing out of wrapper (div)*/
+}
+/*for js*/
+.wrapper.active{
+    height: 520px;
+}
+
+.wrapper.active-popup{
+    transform: scale(1);
+}
+.wrapper .form-box.login{
+    transition: transform .18s ease ;
+    transform: translateX(0px);
+}
+
+/*To change the location of the login js*/
+.wrapper.active .form-box.login{
+    transition: none;
+    transform: translateX(-400px);
+}
+
+.wrapper .form-box.register{
+    position: absolute; /* the positon not static*/
+    transform: translateX(400px);
+}
+
+/*To change the location of the register js */
+.wrapper.active .form-box.register{
+    transition: transform .18s ease ;
+    transition: none;
+    transform: translateX(0);
+}
+.wrapper form-box{
+    width: 100%;
+    padding: 10px;
+   
+    
+}
+.wrapper icon-close {
+    width: 45;
+}
+
+
+.input-box{
+    width: 100% ; 
+    height: 50px;
+     position: relative;
+      margin: 20px 0; 
+}
+.input-box label{
+    position: absolute; 
+     top: 50% ;
+     left: 5px; 
+     transform: translateY(-50%);
+     pointer-events:none;
+     font-size: 1em;
+     transition: .5s;
+}
+.input-box input:focus~label,
+.input-box input:valid~label{
+    top : -5px;
+}
+
+.input-box input{
+    width: 100%;
+     height: 100%;
+      background: transparent; 
+      outline: none;
+       border: none;
+       font-weight: 100;
+       padding: 0 35px 0 5px;
+}
+
+.input-box .icon{
+    position: absolute;
+    right: 8px;
+    line-height: 57px;
+}
+
+.remeber-forget{
+    font-size: .9em;
+    display: flex;
+    margin: -15px 0 15px;
+   justify-content: space-between;
+}
+.remeber-forget a{
+    text-decoration: none;
+}
+
+.remeber-forget a:hover{
+    text-decoration: underline;
+}
+.btn{
+   
+    font-size: large;
+    cursor: pointer;
+}
+
+.login-register{
+    font-size: .9em;
+    text-align: center;
+    margin: 25px 0 10px;  
+}
+
+.login-register p a{
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-register p a:hover{
+    text-decoration: underline;
+}

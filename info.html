@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>information</title>
+    <link rel="stylesheet" href="css/w3css.css">
+    <link rel="stylesheet" href="css/info.css">
+</head>
+
+<body>
+    <div class="w3-sidebar w3-bar-block w3-pale-red w3-card" style="width:300px;">
+        <a href="home.html" class="w3-bar-item w3-button">Home</a>
+       
+        <div class="w3-bar-item w3-button" onclick="myAccFunc()">
+        WebSit<i class="fa fa-caret-down w3-blue"></i></div>
+        <div id="demoAcc" class="w3-hide w3-blue w3-card-4">
+          <a href="#" class="w3-bar-item w3-button">Welcome To Our WebSit</a>
+          <a href="#" class="w3-bar-item w3-button">About Our WebSit</a>
+        </div>
+
+        <div class="w3-bar-item w3-button" onclick="myname()">
+            Teachars<i class="fa fa-caret-down w3-blue"></i></div>
+            <div id="yusra" class="w3-hide w3-blue w3-card-4">
+              <a href="#" class="w3-bar-item w3-button">Yusra Badran</a>
+              <a href="#" class="w3-bar-item w3-button">Hanan Mansor</a>
+              <a href="#" class="w3-bar-item w3-button">Alaa al-Hitar</a>
+        </div>
+      
+        <div class="w3-dropdown-click">
+            <div class="w3-bar-item w3-button" onclick="myDropFunc()">
+              Program Cours <i class="fa fa-caret-down"></i>
+            </div>
+            <div id="demoDrop" class="w3-dropdown-content w3-pink w3-card-4">
+              <a href="#" class="w3-bar-item w3-button">C#</a>
+              <a href="#" class="w3-bar-item w3-button">C++</a>
+              <a href="#" class="w3-bar-item w3-button">Java</a>
+              <a href="#" class="w3-bar-item w3-button">HTML</a>
+              <a href="#" class="w3-bar-item w3-button">CSS</a>
+              <a href="#" class="w3-bar-item w3-button">Java Script</a>
+              <a href="#" class="w3-bar-item w3-button">Php</a>
+            </div>
+        </div>
+
+        
+
+    </div>
+
+        
+
+    <section>
+        <div class="circle circle1">
+            <img src="css/img/test.jfif">
+        </div>
+
+        <div class="circle circle2">
+            <img src="css/img/test2.jfif">
+        </div>
+
+        <div>
+            <h2>Programming Language</h2>
+            <p>If you are an experienceg .NET developer then you might be aware of LINQ and it's advantages. Yes it's a uniform query language to get and filter data from various data sources.
+
+                Fine, but LINQ is beyond that and we can combine various functions and cann operators associated with a LINQ query. Believe it or not, by using those functions we can make LINQ more robust for data processing and manipulation queries.
+                
+                This article shows various functions and operators associated with LINQ and we will see how it makes data processing operations simple.
+                
+                Here we will understand various LINQ operators that will work on data, let's start with aggregation. Here is a few examples.If you are an experienceg .NET developer then you might be aware of LINQ and it's advantages. Yes it's a uniform query language to get and filter data from various data sources.
+
+                Fine, but LINQ is beyond that and we can combine various functions and operators associated with a LINQ query. Believe it or not, by using those functions we can make LINQ more robust for data processing and manipulation queries.
+                Fine, but LINQ is beyond that and we can combine various functions and operators associated with a LINQ query. Believe it or not, by using those functions                
+                This article shows various functions and operators associated with LINQ and we will see how it makes data processing operations simple.
+                We can categorize the operators in many categories. Let's see a few of 
+                We can categorize the operators in many categories. Let's see a few .
+                
+               </p>
+        </div>
+
+
+    </section>
+    
+
+
+
+
+
+
+    <script>
+        function myAccFunc() {
+          var x = document.getElementById("demoAcc");
+          if (x.className.indexOf("w3-show") == -1) {
+            x.className += " w3-show";
+            x.previousElementSibling.className += " w3-indigo";
+          } else { 
+            x.className = x.className.replace(" w3-show", "");
+            x.previousElementSibling.className = 
+            x.previousElementSibling.className.replace(" w3-indigo", "");
+          }
+        }
+
+        function myname() {
+          var x = document.getElementById("yusra");
+          if (x.className.indexOf("w3-show") == -1) {
+            x.className += " w3-show";
+            x.previousElementSibling.className += " w3-indigo";
+          } else { 
+            x.className = x.className.replace(" w3-show", "");
+            x.previousElementSibling.className = 
+            x.previousElementSibling.className.replace(" w3-indigo", "");
+          }
+        }
+        
+        function myDropFunc() {
+          var x = document.getElementById("demoDrop");
+          if (x.className.indexOf("w3-show") == -1) {
+            x.className += " w3-show";
+            x.previousElementSibling.className += " w3-deep-purple";
+          } else { 
+            x.className = x.className.replace(" w3-show", "");
+            x.previousElementSibling.className = 
+            x.previousElementSibling.className.replace(" w3-deep-purple", "");
+          }
+        }
+        </script>
+</body>
+</html>

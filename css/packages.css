@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vb;
+  /* background: url('img/about.jpg') no-repeat; background-size: cover; */
+    background: black;
+    
+   
+}
+header{
+ position:fixed ;
+ top: 0%;
+ left: 0%;
+ width: 100%;
+ height: 8% ;
+ padding: 10px 10px;
+ display: flex;;
+justify-content: space-between;
+align-items: center;
+z-index: 99;
+}
+.logo{
+    font-size: 25px;
+    user-select: none;
+    margin-left: 30px;
+}
+.navigation a{
+    position: relative;
+    font-size: 1.1em;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 10px;
+}
+.navigation a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: rgb(255, 255, 255);
+    border-radius: 5px;
+    transform-origin: right;
+    transform: scaleX(0);
+    transition:transform .5s;
+}
+.navigation a:hover:after{
+    transform-origin:left;
+    transform: scaleX(1);
+}
+
+
+ /* mine page */
+ .container{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap; /*Make the flexible items wrap if necessary*/
+    justify-content: center;
+    align-items: center; 
+    
+ }
+
+ .container .box{
+    position: relative;
+    width: 320px;
+    height: 410px;
+    display: flex;
+    justify-content: center;
+    /*justify-content: center;*/
+    align-items: center;
+    margin: 90px 45px  15px;
+    transition: 0.5s;
+    background: #111;
+   
+ }
+
+ .container .box:hover{
+    transform: translateY(-20px);
+ }
+
+ .container .box::before{
+   content: '';
+   position: absolute;
+   top:0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background: linear-gradient(45deg,#ea8d8d,#a890fe);
+ }
+ .container .box::after{
+    content: '';
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg,#303172,#5ed0d8);
+    filter: blur(30px);
+  }
+  .container .box:nth-child(2)::before,
+  .container .box:nth-child(2)::after{
+
+    background: linear-gradient(315deg,#5d60ee,#ff0058);
+  }
+
+  .container .box:nth-child(3)::before,
+  .container .box:nth-child(3)::after{
+
+    background: linear-gradient(45deg,#303172,#5ed0d8);
+  }
+
+  .container .box span{
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    right: 4px;
+    bottom: 4px;
+    background: rgba(0,0,0,0.6);
+    z-index: 2;
+  }
+  .container .box span::before{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: 50px;
+    bottom: 100px;
+    background: rgba(255,255,255,0.1);
+    pointer-events: none;
+  }
+
+.container .box .content{ /* to pring the text front*/
+    position: relative;
+    z-index: 10;
+    padding: 20px 20px;
+}
+.container .box .content h2{
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+.container .box .content p{
+    font-size: 1.1em;
+    margin-bottom: 0px;
+    line-height: 1.4em;
+}

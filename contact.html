@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contacy</title>
+    <link rel="stylesheet" href="css/w3css.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+    
+    <header class="header w3-text-white  w3-mobile" >
+        <h2 class="logo w3-serif w3-serif w3-mobile"><i>AHY.School</i></h2>
+        <nav class="navigation w3-mobile ">
+            <a href="home.html" class="w3-serif w3-mobile">Home</a> <!-- w3-serif => text font-->
+            <a href="about.html" class="w3-serif w3-mobile"> About</a>
+            <a href="packages.html" class="w3-serif w3-mobile">Packages</a>
+            <a href="info.html" class="w3-serif w3-mobile">Learn</a>
+            <a href="contact.html" class="w3-serif w3-mobile">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="continer  w3-animate-left w3-mobile">
+        <div class="drop w3-mobile">
+           <div class="contant w3-mobile">
+               <h2 class="w3-mobile">Contant Us</h2>
+               <p class="w3-mobile">
+                Left your Message If You Have Any Notes For US 
+                We Will Read it And Contant with you .. 
+               </p>
+              <a href="#" class="btnlogin-popup w3-pink w3-border w3-round-xxlarge w3-hover-border-blue w3-mobile">Message</a>
+          </div>
+        </div>
+    </div>
+ 
+    <div class="message  w3-round-xlarge w3-mobile ">
+        <form class="mess w3-mobile">
+            <div class="w3-mobile w3-mobile">
+                 <label class="w3-text-blue w3-cursive w3-large w3-mobile" >Email</label>   
+                 <input  type="email" required   class="w3-text-white  w3-animate-input w3-border w3-round-xxlarge w3-hover-border-yellow w3-mobile">
+                    
+            </div>
+            <div class="w3-mobile">
+                
+                <label class="w3-text-blue w3-cursive w3-large " >MESSAGE</label><br>
+                <textarea required   class="w3-text-white w3-animate-input w3-border w3-round-xxlarge w3-hover-border-yellow w3-mobile" cols="30" rows="5"></textarea>
+        <button type="submit" class="btn  w3-btn w3-block w3-text-white w3-border w3-round-xlarge w3-cursive w3-border w3-hover-border-red 
+        w3-hover-text-blue  w3-mobile">Sent</button>
+        </div>
+        </form>
+    </div>
+
+    <script>
+        const message = document.querySelector('.message');
+        const btnPopup = document.querySelector('.btnlogin-popup');
+        
+        
+
+        btnPopup.addEventListener('click',()=>{
+            message.classList.add('active-popup');
+});
+
+iconClose.addEventListener('click',()=>{
+    message.classList.remove('active-popup');
+});
+
+</script>
+</body>
+</html>

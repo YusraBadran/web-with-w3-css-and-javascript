@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/w3css.css">
+    <link rel="stylesheet" href="css/normal.css">
+    <title>home</title>
+</head>
+<body > 
+    <header class="header w3-text-white w3-mobile " >
+        <h2 class="logo w3-serif w3-serif w3-mobile"><i>AHY.School</i></h2>
+        <nav class="navigation w3-mobile">
+            <a href="home.html" class="w3-serif w3-mobile">Home</a> <!-- w3-serif => text font-->
+            <a href="about.html" class="w3-serif w3-mobile"> About</a>
+            <a href="packages.html" class="w3-serif w3-mobile">Packages</a>
+            <a href="info.html" class="w3-serif w3-mobile">Learn</a>
+            <a href="contact.html" class="w3-serif w3-mobile">Contact Us</a>
+            <button class="btnlogin-popup w3-button  w3-border w3-border-white w3-round-large w3-hover-white w3-mobile">Login</button>
+        </nav>
+    </header>
+
+    <div class="wrapper  w3-border w3-round-xlarge w3-text-white w3-mobile">
+        <span class="icon-close w3-display-topright w3-margin w3-xxlarge  w3-mobile"> <!-- w3-xxlarge => size-->
+            <ion-icon name="close-outline" style="cursor: pointer;"></ion-icon>
+        </span>
+        <!-- for login-->
+        <div class="form-box login w3-text-white w3-mobile">
+            <h2 class="w3-cursive " style="text-align: center;" >Login</h2>
+            <form action="#">
+                <div class=" w3-border-bottom input-box">
+                    <span class="icon"><ion-icon name="mail"></ion-icon> </span>
+                        <input  type="email" required   class="w3-text-white">
+                        <label class="w3-text-blue w3-cursive" >Email</label>   
+                </div>
+                <div class=" w3-border-bottom input-box ">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                        <input type="password" required  class="w3-text-white">
+                        <label class="w3-text-blue w3-cursive " >Password</label>   <!--w3-cursive => font of text-->
+                </div>
+                <div class="remeber-forget w3-text-pink w3-opacity" > <!--w3-opacity => to opacity the font-->
+                    <label><input type="checkbox" style="margin-right: 3px;">Remeber me</label>
+                    <a href="#" >Forget Password?</a>
+                </div>
+                <button type="submit" class="btn  btn  w3-btn w3-block w3-border w3-round-xlarge w3-cursive w3-border w3-hover-border-red w3-hover-text-blue">Login</button>
+                <div class="login-redister w3-cursive">
+                    <p>Don't have an account?<a href="#" class="register-link">Register</a></p>
+                </div>
+            </form>
+        </div>
+
+         <!-- for Register-->
+         <div class="form-box register w3-text-white w3-mobile">
+            <h2 class="w3-cursive" style="text-align: center;" >Registartion</h2>
+            <form action="#">
+                <div class=" w3-border-bottom input-box">
+                    <span class="icon"><ion-icon name="person"></ion-icon> </span>
+                        <input  type="text" required   class="w3-text-white">
+                        <label class="w3-text-blue w3-cursive" >UserName</label>   
+                </div>
+                <div class=" w3-border-bottom input-box">
+                    <span class="icon"><ion-icon name="mail"></ion-icon> </span>
+                        <input  type="email" required   class="w3-text-white">
+                        <label class="w3-text-blue w3-cursive" >Email</label>   
+                </div>
+                <div class=" w3-border-bottom input-box ">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                        <input type="password" required  class="w3-text-white">
+                        <label class="w3-text-blue w3-cursive " >Password</label>   <!--w3-cursive => font of text-->
+                </div>
+                <div class="remeber-forget w3-text-pink w3-opacity" > <!--w3-opacity => to opacity the font-->
+                    <label><input type="checkbox" style="margin-right: 3px;">I Agree to the term & condition</label>
+                </div>
+                <button type="submit" class="btn  w3-btn w3-block w3-border w3-round-xlarge w3-cursive w3-border w3-hover-border-red w3-hover-text-blue">Register</button>
+                <div class="login-register w3-cursive">
+                    <p>Already have an account? <a href="#" class="login-link">Login</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="w3-panel w3-border-left w3-border-red w3-display-left w3-text-white w3-mobile"  style="margin-left: 30px;">
+        <p class="w3-tooltip w3-sans-serif w3-large">About <span class="w3-text w3-monospace w3-small w3-mobile"><em> " A site specialized in teaching programming languages "</em></span> Us</p>
+        <p class="w3-tooltip w3-sans-serif">Phone <span class="w3-text w3-monospace w3-small w3-wide w3-mobile">(<em>+967-777-432-888 </em>)</span> Number</p>
+        <p class="w3-tooltip  w3-sans-serif">Our <span class="w3-text w3-monospace w3-small w3-mobile"><em> " Yemen (Sana'a)</em> "</span> Loucation</p>
+        <p class="w3-tooltip w3-sans-serif">Email <span class="w3-text w3-monospace w3-small w3-mobile"><em>" ahy.school@gmail.com "</em></span></p>
+      </div>
+
+    
+    <script src="script.js"></script>
+    <!--url (link) for icons using js-->
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    
+</body>
+</html>
